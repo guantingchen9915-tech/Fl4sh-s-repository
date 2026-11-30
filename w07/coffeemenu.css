@@ -1,0 +1,33 @@
+.site-header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #000000;
+    color:rgba(255, 0, 0, 0.719)
+}
+site-header h1 {
+  margin: 0;
+}
+.site-header nav a {
+  color: rgb(14, 46, 228);
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.hero {
+  min-height: 500px;
+  background:
+    linear-gradient(
+      rgba(252, 251, 251, 0.4),
+      rgb(255, 0, 0)
+    ), url("hero.jfif");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(25, 0, 255);
+  text-align: center;
+}
+
