@@ -4,10 +4,13 @@
 （請直接貼上你的 GitHub Pages 網址）
 
 ## 2. 本週成品截圖
-（請直接按 Ctrl + V 貼上你的網頁畫面截圖）
+<img width="1910" height="942" alt="image" src="https://github.com/user-attachments/assets/384de033-8139-4caa-a8d7-121202d45d49" />
+
+
+
 
 ## 3. 本週我修改了哪裡？
--
+內文、背景顏色
 
 ## 4. 本週思考題（Reflection）
 1. （填入本週題目一）
